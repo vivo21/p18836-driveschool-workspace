@@ -39,7 +39,7 @@ python -m venv .venv
 
 `seed_school --reset --anchor 2026-12-28T09:00:00+08:00` 在 PostgreSQL 上可重复得到相同的 ID、创建时间、预约与课时余额；重复执行不会因为序列或实际时钟而漂移。初始 v1 种子为 300 名学员、40 名教练、800 个时段、600 条预约；参考解在引入课时流水后另有 400 条合成课时流水。
 
-`wheelhouse/` 提供 Python 3.10 与 3.13（Windows x64）的离线轮子；安装验证依赖时可用 `--no-index --find-links wheelhouse -r requirements-verifier.txt`。
+`wheelhouse/` 提供 Python 3.10 与 3.13（Windows x64）的离线轮子；运行依赖可用 `pip install --no-index --find-links wheelhouse -r requirements.txt` 安装。
 
 ## 必须保持的约束
 
