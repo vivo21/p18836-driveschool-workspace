@@ -1,0 +1,10 @@
+{% extends "school/base.html" %}
+{% block content %}
+<h2>时段学员名单</h2>
+{% if slot %}
+  <p>{{ slot.coach.name }} · {{ slot.starts_at }} — {{ slot.ends_at }}</p>
+  <p>名单由接口 <code>/api/coach/slots/{{ slot.id }}/roster/</code> 提供。</p>
+{% else %}
+  <p>时段不存在。</p>
+{% endif %}
+{% endblock %}

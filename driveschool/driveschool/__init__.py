@@ -1,0 +1,1 @@
+"""Driveschool Django project package."""

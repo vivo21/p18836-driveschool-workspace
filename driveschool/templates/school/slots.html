@@ -1,0 +1,18 @@
+{% extends "school/base.html" %}
+{% block content %}
+<h2>可约时段</h2>
+<table>
+  <thead><tr><th>时段</th><th>教练</th><th>状态</th></tr></thead>
+  <tbody>
+  {% for slot in slots %}
+    <tr>
+      <td>{{ slot.starts_at }} — {{ slot.ends_at }}</td>
+      <td>{{ slot.coach_name }}</td>
+      <td>{% if slot.is_full %}已满{% else %}可约{% endif %}</td>
+    </tr>
+  {% empty %}
+    <tr><td colspan="3">暂无时段。</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endblock %}
