@@ -34,7 +34,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install --no-index --find-links wheelhouse -r requirements.txt
 .\.venv\Scripts\python.exe manage.py migrate
 .\.venv\Scripts\python.exe manage.py seed_school --reset --anchor 2026-12-28T09:00:00+08:00
-.\.venv\Scripts\python.exe manage.py runserver 127.0.0.1:8212
+.\.venv\Scripts\python.exe manage.py runserver 0.0.0.0:8212
 ```
 
 `seed_school --reset --anchor 2026-12-28T09:00:00+08:00` 在 PostgreSQL 上可重复得到相同的 ID、创建时间、预约与课时余额；重复执行不会因为序列或实际时钟而漂移。初始 v1 种子为 300 名学员、40 名教练、800 个时段、600 条预约；参考解在引入课时流水后另有 400 条合成课时流水。

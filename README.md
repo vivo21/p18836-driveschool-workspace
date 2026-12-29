@@ -28,7 +28,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install --no-index --find-links wheelhouse -r requirements.txt
 .\.venv\Scripts\python.exe driveschool\manage.py migrate
 .\.venv\Scripts\python.exe driveschool\manage.py seed_school --reset --anchor 2026-12-28T09:00:00+08:00
-.\.venv\Scripts\python.exe driveschool\manage.py runserver 127.0.0.1:8212
+.\.venv\Scripts\python.exe driveschool\manage.py runserver 0.0.0.0:8212
 ```
 
 也可以进入 `driveschool/` 目录后以 `manage.py` 运行同样命令。时间规则通过 `common.clock.now()` 读取，设置 `DRIVESCHOOL_NOW` 可以固定测试时钟。
